@@ -14,6 +14,8 @@ float64   poly_start_time
 float64   poly_end_time
 string[] function #Theis field is only used by the obstacles (i.e. when is_agent==false)
 string[] velocity #Theis field is only used by the obstacles (i.e. when is_agent==false)
+float32[] mu            # This field is only used by IMM obstacle tracker for individual mode probability
+bool use_mu             # Distinguish between MoCap detections and GlobalMapper
 geometry_msgs/Vector3 pos
 bool is_agent # defalut is false for boolean (https://design.ros2.org/articles/interface_definition.html)
 float32[] goal

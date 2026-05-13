@@ -23,6 +23,10 @@ rosidl_generate_interfaces(${PROJECT_NAME}
   "msg/Trajectory.msg"
   "msg/Mode.msg"
   "msg/YawOutput.msg"
+  "msg/SpeedyPath.msg"
+  "msg/VwCommand.msg"
+  "msg/VwCommandList.msg"
+  "msg/Halt.msg"
   "msg/PNAdaptation.msg"
   "srv/FlightCommand.srv"
   DEPENDENCIES std_msgs geometry_msgs
